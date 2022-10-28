@@ -1,0 +1,18 @@
+# Analyseren
+
+Tijdens de Analyseer fase heb ik verschillende talks gevolgd over toegankelijkheid. Hierbij heb ik een aantal checkpunten gekregen waarmee ik kan controleren of mijn pagina toegankelijk is. Een aantal voorbeelden van deze checkpunten zijn; 
+
+* Gebruik naast kleuren ook symbolen, labels en teksten.
+
+*  Contrast is belangrijk voor de leesbaarheid van een tekst.
+
+*  Bij grote tekst hoeft het contrast minder groot te zijn.
+ 
+* Maak gebruik van Aria roles (alleen waar dit nodig is).
+
+* Gebruik de juiste tags voor de juiste elementen.
+
+Vervolgens ben ik mijn eigen website gaan checken aan de hand van Lighthouse. Hieronder de eerste score van de toegankelijkheid van mijn pagina.
+![TOEGANKELIJK](https://user-images.githubusercontent.com/112861166/198568017-4e46d464-4c45-475f-94e0-9e7d4a555538.png)
+
+Verder heb ik gezocht naar voorbeelden van een goede toegankelijke website. Hierbij ben ik op de website van Hilton gekomen. Bij deze website heb je skip links zodat je met een screenreader snel door de website heen kan komen. Bij Ontwerpen(LINK) vind je meer informatie over welke onderdelen van de Hilton website ik op mijn eigen pagina heb geïmplementeerd.
