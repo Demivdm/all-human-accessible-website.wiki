@@ -13,6 +13,7 @@ Tijdens de Analyseer fase heb ik verschillende talks gevolgd over toegankelijkhe
 * Gebruik de juiste tags voor de juiste elementen.
 
 Vervolgens ben ik mijn eigen website gaan checken aan de hand van Lighthouse. Hieronder de eerste score van de toegankelijkheid van mijn pagina.
+
 ![TOEGANKELIJK](https://user-images.githubusercontent.com/112861166/198568621-ef286463-e42b-4a52-8b10-226aefeb90ca.png)
 
 
