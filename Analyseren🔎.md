@@ -17,4 +17,4 @@ Vervolgens ben ik mijn eigen website gaan checken aan de hand van Lighthouse. Hi
 ![TOEGANKELIJK](https://user-images.githubusercontent.com/112861166/198568621-ef286463-e42b-4a52-8b10-226aefeb90ca.png)
 
 
-Verder heb ik gezocht naar voorbeelden van een goede toegankelijke website. Hierbij ben ik op de website van Hilton gekomen. Bij deze website heb je skip links zodat je met een screenreader snel door de website heen kan komen. Bij Ontwerpen(LINK) vind je meer informatie over welke onderdelen van de Hilton website ik op mijn eigen pagina heb geïmplementeerd.
+Verder heb ik gezocht naar voorbeelden van een goede toegankelijke website. Hierbij ben ik op de website van Hilton gekomen. Bij deze website heb je skip links zodat je met een screenreader snel door de website heen kan komen. Bij [ontwerpen](https://github.com/Demivdm/all-human-accessible-website/wiki/Ontwerpen%E2%9C%8F)vind je meer informatie over welke onderdelen van de Hilton website ik op mijn eigen pagina wil implementeren.
