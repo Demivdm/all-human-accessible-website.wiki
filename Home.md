@@ -6,5 +6,6 @@ Check hier mijn wiki
 
 * [Bouwen🛠](https://github.com/Demivdm/all-human-accessible-website/wiki/Bouwen%F0%9F%9B%A0)
 
-Intergreren
-Testen
+* [Integreren📥](https://github.com/Demivdm/all-human-accessible-website/wiki/Integreren%F0%9F%93%A5)
+
+
