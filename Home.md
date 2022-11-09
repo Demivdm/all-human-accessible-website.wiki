@@ -8,4 +8,6 @@ Check hier mijn wiki
 
 * [Integreren📥](https://github.com/Demivdm/all-human-accessible-website/wiki/Integreren%F0%9F%93%A5)
 
+* [Testen🧩](https://github.com/Demivdm/all-human-accessible-website/wiki/Testen%F0%9F%A7%A9)
+
 
